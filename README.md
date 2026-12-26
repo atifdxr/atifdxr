@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Hey, I'm Atif Tanveer
 
-<!--
-**atifdxr/atifdxr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring AI Engineer | Python Developer
 
-Here are some ideas to get you started:
+I'm a student passionate about Artificial Intelligence, programming and building intelligent solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 About Me
+
+- 🤖 Exploring Artificial Intelligence and Machine Learning
+- 🐍 Learning and developing with Python
+- 🧠 Interested in AI Agents and AI Evaluation
+- 🔧 Creator of KAIZEN AI — an offline AI assistant
+- 🎯 Working towards becoming an AI Engineer
+
+🛠️ Tech Interests
+
+"Python" "Artificial Intelligence" "Machine Learning" "Raspberry Pi" "AI Agents"
+
+🌐 Connect With Me
+
+- 💻 GitHub: https://github.com/atifdxr
+- 🏆 Kaggle: [Add your Kaggle profile link here]
+
+---
+
+Innovate. Improve. Inspire. 🚀
